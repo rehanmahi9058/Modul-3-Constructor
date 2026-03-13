@@ -1,0 +1,6 @@
+judul; asep
+penulis; vgcgv
+tahun; 1221
+halaman; 2123
+sinopsis; fgdhbjg
+royalti; 0.1
